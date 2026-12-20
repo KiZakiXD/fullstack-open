@@ -1,0 +1,24 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML is easy"
+    },
+    {
+      "id": "2",
+      "content": "Browser can execute only JavaScript"
+    }
+  ],
+  "anecdotes": [
+    {
+      "id": "1",
+      "content": "If it hurts, do it more often",
+      "votes": 0
+    },
+    {
+      "id": "2",
+      "content": "Premature optimization is the root of all evil.",
+      "votes": 0
+    }
+  ]
+}
